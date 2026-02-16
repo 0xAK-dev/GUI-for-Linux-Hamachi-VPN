@@ -2,6 +2,8 @@
 
 A simple graphical interface for managing **LogMeIn Hamachi VPN** on Linux.
 
+![Application screenshot](images/img.png)
+
 You can:
 - create networks
 - join networks
@@ -27,3 +29,4 @@ pip install -r requirements.txt
 ## Run
 
 `python3 app.py`
+
